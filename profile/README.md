@@ -1,16 +1,36 @@
-# Hi There
-ZakoDevTeam is a developer-driven, non-profit organization.
-Starting from 2025, this year marks the second year since we met.
+# ZakoDevTeam
 
-# Projects
+ZakoDevTeam is a small, developer-driven team building tools and platforms
+in the open. Even if you cannot grasp the future, do not forget tomorrow.
 
-## NekoLink
-NekoLink is a simple and easy-to-use frp platform.
-Development is more than halfway complete, and public beta testing is expected to begin before 2027.
-> Website: <https://frp.zako.net.cn>
+## Projects
 
-## NaiveN
-NaiveN is a simple visual code editor based on Naive UI and Vue 3.
-It provides a simple yet powerful page that allows you to modify your code more easily and intuitively.
-> GitHub: <https://github.com/zakonet/NaiveN>
+### NekoLink
 
+A simple, easy-to-use frp platform. Development is more than halfway
+complete, and public beta testing is expected to begin before 2027.
+Website: <https://frp.zako.net.cn>
+
+### NaiveN
+
+A visual low-code builder for Naive UI and Vue 3 — compose pages from
+components instead of writing every line by hand.
+Repository: <https://github.com/zakonet/NaiveN> ·
+Demo: <https://naiven.zako.net.cn>
+
+### mgit
+
+A tiny git-like CLI over the GitHub Git Data API: clone, status, push,
+pull, pull requests, and issues with just a token, no local `.git` needed.
+Repository: <https://github.com/zakonet/mgit>
+
+### LumoraX
+
+Local VRM VTuber streaming with OBS output, in the browser or as a Tauri
+desktop app.
+Repository: <https://github.com/zakonet/LumoraX>
+
+## Elsewhere
+
+- Website: <https://zako.net.cn>
+- Status: <https://status.zako.net.cn>
